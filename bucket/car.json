@@ -1,5 +1,5 @@
 {
-    "version": "0.71.0",
+    "version": "0.72.0",
     "description": "Common Agent Runtime — deterministic execution layer for AI agents (CLI + server)",
     "homepage": "https://github.com/Parslee-ai/car-releases",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Parslee-ai/car-releases/releases/download/v0.71.0/car-win32-x64-msvc.zip",
-            "hash": "a4d404ca3a62a1a15bea64c3f1ccdde6f088d1074848414f7eef1a52d6fdbab1"
+            "url": "https://github.com/Parslee-ai/car-releases/releases/download/v0.72.0/car-win32-x64-msvc.zip",
+            "hash": "a05edffcbacd6a7c38390f2456e650a7266bd521e8dcfd6953ffc601ee4d23b0"
         }
     },
     "bin": [
